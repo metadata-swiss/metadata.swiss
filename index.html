@@ -1,141 +1,459 @@
 <!DOCTYPE html>
 <html lang="de">
-<head> 
+<head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" type="text/css" href="src/css/mds.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="metadata.swiss: die zukünftige gemeinsame Metadatenplattform der Schweiz.">
+    <link rel="stylesheet" type="text/css" href="src/css/mds.css">
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <title>metadata.swiss</title>
+    <title>metadata.swiss – Metadatenplattform der Schweiz</title>
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Zum Hauptinhalt springen / Aller au contenu principal</a>
     <header>
         <div class="header-wrapper">
             <div class="layout-brand">
                 <div class="logo">
-                    
-                        <img src="assets/logo.svg" alt="Logo Eidgenossenschaft">
-                    
+                    <img src="assets/logo.svg" alt="Logo der Schweizerischen Eidgenossenschaft">
                 </div>
-                <h1 class="header-title">metadata.swiss</h1>
+                <p class="header-title">metadata.swiss</p>
             </div>
-            <div class="header-controls">
-                <nav aria-label="Language selector">
-                    <ul class="language-switcher">
-                        <li><a href="?lang=de" data-lang="de" lang="de">DE</a></li>
-                        <li><a href="?lang=fr" data-lang="fr" lang="fr">FR</a></li>
-                    </ul>
-                </nav>
-            </div>
+            <nav aria-label="Sprachauswahl / Choix de la langue">
+                <ul class="language-switcher">
+                    <li><a href="?lang=de" data-lang="de" lang="de">DE</a></li>
+                    <li><a href="?lang=fr" data-lang="fr" lang="fr">FR</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <main>
-        <div class="content-wrapper">
-            <section class="lang-section" data-lang-section="de" lang="de">
-                <h1>Die zukünftige Metadatenplattform der Schweiz</h1>
-                <div class="intro">
-                    <p><b>Derzeit betreibt das Bundesamt für Statistik (BFS) zwei Metadatenplattformen: <a href="https://opendata.swiss/de" target="_blank">opendata.swiss</a> für Open Government Data (OGD) und <a href="https://www.i14y.admin.ch/de/home" target="_blank">I14Y</a> für Interoperabilität. Um den Zugang zu Informationen zu erleichtern und den Betrieb effizienter zu machen, werden die zwei Plattformen im Projekt metadata.swiss bis im Jahr 2028 zusammengeführt.</b></p>
-                    
-                    <p>Die neue Plattform verfolgt folgende Hauptziele:</p>
-                    <ul>
-                        <li><b>Konsolidierung</b>: Zugang und Gouvernanz von Metadaten über eine einheitliche Plattform steuern.</li>
-                        <li><b>Effizienz</b>: Vorantreiben des "Once-Only-Prinzips", das eine einmalige Datenerfassung und deren behördenübergreifende Wiederverwendung ermöglicht.</li>
-                        <li><b>Transparenz</b>: Nachvollziehbarkeit und OGD-Ansatz der Schweizer Behörden fördern.</li>
-                        <li><b>Optimierung</b>: Harmonisierung und Optimierung der technischen und organisatorischen Ressourcen des Bundes.</li>
-                    </ul>
-                    
-                    <p>Im Projekt metadata.swiss entsteht der nationale Metadatenkatalog und ein Instrument, das die Datenharmonisierung und die Interoperabilität unterstützt. Im Katalog werden Datensätze von öffentlichem Interesse, elektronische Schnittstellen (API) und digitale Behördenleistungen auffindbar gemacht. Hierfür werden die FAIR Prinzipien angewandt. Zudem werden Datenstrukturen, Nomenklaturen und Referenzdaten abgebildet und deren Zusammenhänge sichtbar gemacht.</p>
-                    
-                    <p>Die Umsetzung des Projekts erfolgt durch das Kompetenzzentrum Datenbewirtschaftung und den Bereich Metadatenplattform des BFS. Die Arbeiten erfolgen in enger Abstimmung mit den Data Stewards der Bundesverwaltung und der Open Government Data Community. Das Projekt verbindet Datenanbietende und Datennutzende wie Bundesverwaltung, Kantone und Gemeinden, Forschung, Wirtschaft sowie Bürgerinnen und Bürger, die je nach Kontext beide Rollen einnehmen können.</p>
-                    <form action="https://www.bfs.admin.ch/de/metadatenkatalog">
-                        <button type="submit" class="btn btn-primary">
-                            Zur Projektseite gehen
-                        </button>
-                    </form>
-                    <div class="definition-box">
-                        <h2>Was versteht man unter Metadaten?</h2>
-                        <p>Metadaten sind strukturierte Informationen, die den Inhalt, die Struktur, die Herkunft oder den Kontext von Daten beschreiben. Sie sind für die effiziente Verwaltung, die Suche und die interoperable Nutzung von Daten unverzichtbar.</p>
+    <main id="main-content">
+        <section class="lang-section" data-lang-section="de" lang="de">
+            <div class="content-wrapper">
+                <div class="hero">
+                    <div class="hero-copy">
+                        <p class="eyebrow">metadata.swiss</p>
+                        <h1>Die zukünftige Metadatenplattform der Schweiz</h1>
+                        <p class="lead">Das Bundesamt für Statistik führt opendata.swiss und I14Y bis 2028 zu metadata.swiss zusammen. Die gemeinsame Plattform wird den Zugang zu Metadaten vereinfachen und Datenharmonisierung sowie Interoperabilität unterstützen.</p>
                     </div>
+                    <figure class="hero-image">
+                        <img src="https://prod-bfsadminch-hcms-sdweb.imgix.net/dam/de/sd-web/Iq0B-2mFDrob/bfs_01-02-10.webp?auto=format&amp;w=1024" alt="Illustration von geordneten Datenbausteinen auf einer Plattform">
+                    </figure>
                 </div>
-            </section>
 
-            <section class="lang-section" data-lang-section="fr" lang="fr" hidden>
-                <h1>La future plateforme unifiée de métadonnées de la Suisse</h1>
-                <div class="intro">
-                    <p><b>L'Office fédéral de la statistique (OFS) gère aujourd'hui deux plateformes de métadonnées : <a href="https://opendata.swiss/fr" target="_blank">opendata.swiss</a> pour les données publiques ouvertes et <a href="https://www.i14y.admin.ch/fr/home" target="_blank">I14Y</a> pour l'intéropérabilité. Pour simplifier l'accès à l'information et améliorer l'efficacité de l'administration, ces deux outils fusionneront dans le projet metadata.swiss jusqu'en 2028.</b></p>
-                    
-                    <p>Cette nouvelle plateforme unique poursuit quatre objectifs majeurs:</p>
-                    <ul>
-                        <li><b>Centralisation</b> : Optimiser l'accès et la gouvernance des métadonnées via une plateforme unique.</li>
-                        <li><b>Efficacité</b> : Soutenir l'application du principe « once-only », permettant une saisie unique des données pour une réutilisation transversale.</li>
-                        <li><b>Transparence</b> : Renforcer la lisibilité et l'ouverture de l'administration suisse.</li>
-                        <li><b>Optimisation</b> : Harmoniser et optimiser les ressources techniques et organisationnelles de la Confédération.</li>
-                    </ul>
-                    
-                    <p>Dans le projet metadata.swiss émergera le catalogue de métadonnées nationale et un instrument qui soutient l'harmonisation des données et l'interopérabilité. Il répertoriera les jeux de données d'intérêt publique, des APIs et des prestations numériques des autorités dans le respect des principes FAIR ; et cartographiera les structures de données, les nomenclatures et les données de référence, en rendant visible leur interaction.</p>
-                    
-                    <p>Ce projet est piloté par le Centre de compétence Gestion des données et le domaine Plateformes de métadonnées de l'OFS, en synergie avec les Data Stewards fédéraux et la communauté OGD. Le projet met en relation les fournisseurs et les utilisateurs de données, tels que l'administration fédérale, les cantons et les communes, les milieux de la recherche, le secteur privé ainsi que les citoyens, qui peuvent endosser ces deux rôles selon le contexte.</p>
-                    <form action="https://www.bfs.admin.ch/fr/catalogue-metadonnees" method="get">
-                        <button type="submit" class="btn btn-primary">
-                            Accédez à la page du projet
+                <div class="page-layout">
+                    <div class="page-content">
+                <section class="page-section" id="de-direktzugang">
+                    <h2>Direktzugang</h2>
+                    <div class="link-cards">
+                        <a class="link-card link-card-opendata" href="https://opendata.swiss/de">
+                            <span>opendata.swiss</span>
+                            <strong>Die Plattform für offene Daten in der Schweiz</strong>
+                            <img class="card-logo" src="assets/opendata-swiss-logo.png" alt="" aria-hidden="true">
+                        </a>
+                        <a class="link-card link-card-i14y" href="https://www.i14y.admin.ch/de/home">
+                            <span>I14Y.admin.ch</span>
+                            <strong>Das zentrale Werkzeug für die Datenharmonisierung</strong>
+                            <img class="card-logo card-logo-i14y" src="assets/i14y-logo.png" alt="" aria-hidden="true">
+                        </a>
+                        <button class="link-card link-card-disabled" type="button" disabled>
+                            <span>metadata.swiss</span>
+                            <span class="preview-label">Preview</span>
+                            <strong>Plattform für offene Daten und Datenharmonisierung. Preview: Sommer 2027</strong>
                         </button>
-                    </form>
-                    <div class="definition-box">
-                        <h2>Qu'entend-on par métadonnées ?</h2>
-                        <p>Les métadonnées sont des informations structurées qui décrivent le contenu, la structure, l'origine ou le contexte des données. Elles sont indispensables à la gestion efficace, à la recherche et à l'utilisation interopérable des données.</p>
                     </div>
+                </section>
+
+                <section class="page-section" id="de-projekt">
+                    <h2>Ein gemeinsamer Zugang zu Metadaten</h2>
+                    <p>Das BFS betreibt heute zwei Metadatenplattformen: <a href="https://opendata.swiss/de">opendata.swiss</a> für Open Government Data (OGD) und <a href="https://www.i14y.admin.ch/de/home">I14Y</a> für Interoperabilität. Um den Zugang zu Informationen zu erleichtern und den Betrieb effizienter zu gestalten, werden beide Angebote 2028 zusammengeführt.</p>
+                    <p>Metadaten beschreiben Inhalt, Struktur, Herkunft oder Kontext von Daten. Sie sind für die effiziente Bewirtschaftung, Suche und interoperable Nutzung von Daten zentral. metadata.swiss wird der nationale Metadatenkatalog und ein Instrument für Datenharmonisierung und Interoperabilität. Der Katalog macht Datensätze von öffentlichem Interesse, elektronische Schnittstellen (API) und digitale Behördenleistungen auffindbar. Zudem werden Datenstrukturen, Nomenklaturen und Referenzdaten sowie deren Zusammenhänge sichtbar.</p>
+                    <p>Das Projekt wird durch das Kompetenzzentrum Datenbewirtschaftung und den Bereich Metadatenplattform des BFS umgesetzt. Die Arbeiten erfolgen in enger Abstimmung mit den Data Stewards der Bundesverwaltung und der Open Government Data Community.</p>
+                    <details>
+                        <summary>Mehr Informationen zu opendata.swiss</summary>
+                        <p>Das Portal opendata.swiss umfasst einen Katalog mit über 16'000 Datensätzen von Bund, Kantonen, Gemeinden und weiteren Organisationen. Es erleichtert die Suche nach Verwaltungsdaten und fördert deren Weiterverwendung in verschiedensten Bereichen wie Gesundheit, Demografie, Mobilität oder Wetter.</p>
+                    </details>
+                    <details>
+                        <summary>Mehr Informationen zur Interoperabilitätsplattform I14Y</summary>
+                        <p>Auf der Interoperabilitätsplattform I14Y können Schweizer Behörden Datensätze und Schnittstellen dokumentieren, suchen und vergleichen. Grundlegende Definitionen, sogenannte Konzepte, lassen sich wiederverwenden. So erleichtert I14Y die Datenharmonisierung und unterstützt eine effizientere Datenbewirtschaftung in der öffentlichen Verwaltung der Schweiz.</p>
+                    </details>
+                </section>
+
+                <section class="page-section" id="de-ziele">
+                    <h2>Was die neue Plattform bieten wird</h2>
+                    <p>Die Zusammenführung sorgt dafür, dass Metadaten einheitlich verwaltet und über einen zentralen Zugangspunkt genutzt werden können.</p>
+                    <ul class="feature-grid">
+                        <li><strong>Vereinfachte Prozesse</strong><span>Ein zentraler Zugangspunkt ersetzt den Wechsel zwischen verschiedenen Plattformen.</span></li>
+                        <li><strong>Konsolidierte Gouvernanz</strong><span>Metadaten werden national kohärenter und mit höherer Qualität verwaltet.</span></li>
+                        <li><strong>Effizienz und Once-Only</strong><span>Daten werden einmal erfasst und behördenübergreifend mehrfach verwendet.</span></li>
+                        <li><strong>Gebündeltes Fachwissen</strong><span>Erfahrungen aus opendata.swiss und I14Y werden integriert und Redundanzen vermieden.</span></li>
+                        <li><strong>Internationale Kompatibilität</strong><span>Die Architektur erleichtert die Angleichung an europäische Standards und den Austausch über Grenzen hinweg.</span></li>
+                        <li><strong>Datenkartografie</strong><span>Verknüpfungen zwischen Datensätzen, Schnittstellen, Nomenklaturen und Referenzdaten werden sichtbar.</span></li>
+                    </ul>
+                    <h3>Projektziele und Nutzen</h3>
+                    <ul>
+                        <li><strong>Konsolidierung:</strong> Zugang und Gouvernanz von Metadaten über eine einheitliche Plattform steuern.</li>
+                        <li><strong>Transparenz:</strong> Nachvollziehbarkeit und den OGD-Ansatz der Schweizer Behörden fördern.</li>
+                        <li><strong>Optimierung und Nachhaltigkeit:</strong> technische Ressourcen harmonisieren, Entwicklungs- und Betriebskosten reduzieren und eine nachhaltige Infrastruktur schaffen.</li>
+                        <li><strong>Für Datenanbietende:</strong> einheitliche Publikationsprozesse, weniger Doppelspurigkeiten und fokussierte Unterstützung.</li>
+                        <li><strong>Für Datennutzende:</strong> eine einfachere Suche, zentralen Zugang und bessere Übersicht über Zusammenhänge.</li>
+                    </ul>
+                </section>
+
+                <section class="page-section" id="de-roadmap">
+                    <h2>Roadmap und Planung</h2>
+                    <p>Das Projekt baut auf opendata.swiss sowie den Entwicklungen von I14Y auf.</p>
+                    <ol class="timeline">
+                        <li><strong>2024–2026: Initialisierung und Konzeption</strong><span>Gemeinsame Architektur, Gouvernanzmodell und detaillierte Planung der Zusammenführung.</span></li>
+                        <li><strong>2026–2027: Entwicklung und Angleichung</strong><span>Finanzierung und Validierung, gemeinsames Backend sowie schrittweise Angleichung der Funktionen.</span></li>
+                        <li><strong>2028: Fusion und Migration</strong><span>Zusammenführung der Plattformen, Datenmigration und Umstellung auf neue Schnittstellen.</span></li>
+                        <li><strong>Nach 2028: Optimierung und Erweiterung</strong><span>Schrittweise Stilllegung der alten Instanzen und Einführung erweiterter Dienste.</span></li>
+                    </ol>
+                    <p class="note">Die genauen Termine werden zu einem späteren Zeitpunkt kommuniziert. Über wichtige Schritte wird laufend informiert.</p>
+                </section>
+
+                <section class="page-section" id="de-uebergang">
+                    <h2>Was Datenanbietende und Datennutzende wissen müssen</h2>
+                    <p>Langfristig bietet das BFS nur noch eine Plattform für die Veröffentlichung und den Abruf von Metadaten an. Bei I14Y und opendata.swiss wird die Kompatibilität so weit wie möglich gewährleistet, und die Daten werden migriert. DCAT-AP CH bleibt der Referenzstandard.</p>
+                    <p>Die neue Oberfläche wird übersichtlich und benutzerfreundlich gestaltet. Das Projektteam arbeitet eng mit den Beteiligten an den Anforderungen und einem reibungslosen Übergang. In Steuerungsausschüssen und Arbeitsgruppen bringen unter anderem Kantone und Datennutzende ihr Fachwissen ein.</p>
+                </section>
+
+                <section class="page-section" id="de-faq">
+                    <h2>Häufig gestellte Fragen</h2>
+                    <details>
+                        <summary>Was ist der Unterschied zwischen opendata.swiss, I14Y und metadata.swiss?</summary>
+                        <p>opendata.swiss ist die Plattform für offene Daten. I14Y stellt Metadaten zu Datensätzen, Datenstrukturen und Nomenklaturen für die Interoperabilität bereit. metadata.swiss wird die gemeinsame Nachfolgeplattform, die beide Funktionsbereiche bis 2028 zusammenführt.</p>
+                    </details>
+                    <details>
+                        <summary>Sind geplante Entwicklungen der heutigen Plattformen hinfällig?</summary>
+                        <p>Nein. Doppelentwicklungen sollen jedoch vermieden werden. Erkenntnisse und Kompetenzen aus opendata.swiss next und I14Y fliessen in die technische Umsetzung von metadata.swiss ein.</p>
+                    </details>
+                    <details>
+                        <summary>Was geschieht mit den Portalen opendata.swiss und I14Y?</summary>
+                        <p>Die Inhalte von I14Y werden schrittweise migriert. opendata.swiss next schafft den Übergang zu einer neuen Architektur und stärkt die Rolle als Aggregationsportal für offene Daten. Die Kompatibilität und Migration werden so weit wie möglich gewährleistet.</p>
+                    </details>
+                    <details>
+                        <summary>Wann wird metadata.swiss online gehen?</summary>
+                        <p>Die Inbetriebnahme ist für 2028 vorgesehen. Bis dahin werden opendata.swiss next und der Betrieb von I14Y fortgeführt.</p>
+                    </details>
+                    <details>
+                        <summary>Wie werden Interessengruppen vertreten?</summary>
+                        <p>Projektkomitees und Arbeitsgruppen ermöglichen die Einbindung von Fachwissen aus Kantonen, Gemeinden, Forschung und Privatwirtschaft. Interessierte können sich an das Projektteam wenden.</p>
+                    </details>
+                    <details>
+                        <summary>Wie hängt metadata.swiss mit opendata.swiss next zusammen?</summary>
+                        <p>opendata.swiss next ist der erste konkrete Umsetzungsschritt der Vision 2030 für die Metadatenportale des BFS. Die gemeinsame Lösung unter dem Dach von metadata.swiss bündelt künftig opendata.swiss und I14Y auf einer einheitlichen technischen Grundlage.</p>
+                    </details>
+                </section>
+
+                <section class="page-section contact-section" id="de-kontakt">
+                    <h2>Kontakt</h2>
+                    <p>Besuchen Sie diese Seite regelmässig für Neuigkeiten, Aktualisierungen der Roadmap und wichtige Ankündigungen. Der <a href="https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd/gemeinschaft/newsmail.html">OGD-Newsletter</a> und der <a href="https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/kontakt/newsmail-abonnement.html">I14Y-Newsletter</a> fassen Informationen zum Projekt zusammen.</p>
+                    <p>Bei Fragen, um Fachwissen einzubringen oder Unterstützung zu erhalten: <a href="mailto:opendata@bfs.admin.ch">opendata@bfs.admin.ch</a> oder <a href="mailto:i14y@bfs.admin.ch">i14y@bfs.admin.ch</a>.</p>
+                </section>
+                <section class="page-section" id="de-weiterfuehrende-informationen">
+                        <h2>Weiterführende Informationen</h2>
+                        <details>
+                            <summary>Links zur Interoperabilitätsplattform I14Y</summary>
+                            <ul>
+                                <li><a href="https://www.i14y.admin.ch">Die Interoperabilitätsplattform I14Y</a> – Die Interoperabilitätsplattform I14Y ist der nationale Katalog für interne und öffentliche Verwaltungsdaten. Sie dient vor allem der Datenharmonisierung.</li>
+                                <li><a href="https://www.bfs.admin.ch/bfs/de/home/nadb/nadb.html">Das Programm Nationale Datenbewirtschaftung (NaDB)</a> – Die Interoperabilitätsplattform I14Y wurde als Projekt im Rahmen des Programms Nationale Datenbewirtschaftung (NaDB) lanciert.</li>
+                            </ul>
+                        </details>
+                        <details>
+                            <summary>Links zum Portal opendata.swiss</summary>
+                            <ul>
+                                <li><a href="https://www.opendata.swiss">Das Portal opendata.swiss</a> – ist die Schweizer Plattform für Open Government Data, die vom Kompetenzzentrum Datenbewirtschaftung verwaltet wird. Sie bietet Zugang zu einer Auswahl von öffentlichen Datensätzen, die von Organisationen – darunter Bundes-, Kantons- und Gemeindebehörden – bereitgestellt werden. Die Plattform soll die Offenlegung von Daten vorantreiben und ihre Weiterverwendung zugunsten von Innovation und Transparenz fördern.</li>
+                                <li>Das Bundesgesetz über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (<a href="https://www.fedlex.admin.ch/eli/cc/2023/682/de#art_10">EMBAG</a>) verlangt, dass öffentliche Daten frei zugänglich gemacht werden. Um die Verwaltungseinheiten bei der Veröffentlichung der Daten zu unterstützen, stehen zwei Leitfäden zur Verfügung: ein strategischer Leitfaden für Dateneigentümer (Data Owner) und ein praktischer Leitfaden für Datenverwalter (Data Stewards).</li>
+                                <li><a href="https://opendata.swiss/de/showcase">Konkrete Beispiele für die OGD-Nutzung in der Schweiz</a> – Sehen Sie sich mit OGD erstellte Anwendungen, Visualisierungen und Projekte an! Die Beispiele zeigen, welche Auswirkungen OGD auf die Innovation und die Gesellschaft haben.</li>
+                            </ul>
+                        </details>
+                        <details>
+                            <summary>Rechtliche Grundlagen</summary>
+                            <ul>
+                                <li><a href="https://www.fedlex.admin.ch/eli/fga/2023/787">Bundesgesetz über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAG)</a> – Rechtliche Grundlage bildet das Bundesgesetz über den Einsatz elektronischer Mittel zur Erfüllung von Behördenaufgaben (EMBAG), insbesondere die Artikel 10 (Open Government Data) und 14 (Interoperabilitätsplattform).</li>
+                                <li><a href="https://www.fedlex.admin.ch/eli/cc/2025/235">Verordnung über die digitalen Dienste und die digitale Transformation in der Bundesverwaltung (DigiV)</a> – Die Verordnung über die digitalen Dienste und die digitale Transformation in der Bundesverwaltung präzisiert das EMBAG.</li>
+                            </ul>
+                        </details>
+                        <details>
+                            <summary>Bleiben Sie informiert</summary>
+                            <ul>
+                                <li><a href="https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd/gemeinschaft/newsmail.html">Newsmail von opendata.swiss</a></li>
+                                <li><a href="https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/kontakt/newsmail-abonnement.html">Newsmail von I14Y</a></li>
+                                <li><a href="https://www.bfs.admin.ch/de/newsmail-de">Newsmails abonnieren</a></li>
+                                <li><a href="https://www.linkedin.com/showcase/opendata-swiss/">LinkedIn-Kanal von opendata.swiss</a></li>
+                                <li><a href="https://www.linkedin.com/showcase/i14y/">LinkedIn-Kanal von I14Y</a></li>
+                            </ul>
+                        </details>
+                </section>
+                    </div>
+                    <aside class="toc" aria-labelledby="de-toc-title">
+                        <nav aria-label="Inhaltsverzeichnis">
+                            <h2 id="de-toc-title">Inhaltsverzeichnis</h2>
+                            <ul>
+                                <li><a href="#de-direktzugang">Direktzugang</a></li>
+                                <li><a href="#de-projekt">metadata.swiss</a></li>
+                                <li><a href="#de-ziele">Was die neue Plattform bieten wird</a></li>
+                                <li><a href="#de-roadmap">Roadmap und Planung</a></li>
+                                <li><a href="#de-uebergang">Informationen zum Übergang</a></li>
+                                <li><a href="#de-faq">Häufig gestellte Fragen</a></li>
+                                <li><a href="#de-kontakt">Kontakt</a></li>
+                                <li><a href="#de-weiterfuehrende-informationen">Weiterführende Informationen</a></li>
+                            </ul>
+                        </nav>
+                    </aside>
                 </div>
-            </section>
-        </div>
+            </div>
+        </section>
+
+        <section class="lang-section" data-lang-section="fr" lang="fr" hidden>
+            <div class="content-wrapper">
+                <div class="hero">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Service</p>
+                        <h1>Catalogue de métadonnées</h1>
+                        <p class="lead">L'Office fédéral de la statistique met à disposition des plateformes sur lesquelles l'administration publique décrit ses jeux de données. Ces métadonnées facilitent la recherche et la compréhension des données. Elles répondent à des questions telles que : qui est responsable pour les données ? Qui y a accès ? Comment sont-elles structurées ?</p>
+                        <a class="btn btn-primary" href="#fr-acces-direct">Accès direct</a>
+                    </div>
+                    <figure class="hero-image">
+                        <img src="https://prod-bfsadminch-hcms-sdweb.imgix.net/dam/fr/sd-web/Iq0B-2mFDrob/bfs_01-02-10.webp?auto=format&amp;w=1024" alt="Illustration : une personne avec une tablette se tient sur une plateforme avec des blocs de données ordonnés ; un bloc mis en évidence est relié à un cristal avec une flèche montante.">
+                    </figure>
+                </div>
+
+                <div class="page-layout">
+                    <div class="page-content">
+                <section class="page-section" id="fr-acces-direct">
+                    <h2>Accès direct</h2>
+                    <div class="link-cards">
+                        <a class="link-card link-card-opendata" href="https://opendata.swiss/fr">
+                            <span>opendata.swiss</span>
+                            <strong>Plateforme des données ouvertes de l’administration publique suisse</strong>
+                            <img class="card-logo" src="assets/opendata-swiss-logo.png" alt="" aria-hidden="true">
+                        </a>
+                        <a class="link-card link-card-i14y" href="https://www.i14y.admin.ch/fr/home">
+                            <span>I14Y</span>
+                            <strong>Plateforme d’interopérabilité I14Y</strong>
+                            <img class="card-logo card-logo-i14y" src="assets/i14y-logo.png" alt="" aria-hidden="true">
+                        </a>
+                        <button class="link-card link-card-disabled" type="button" disabled>
+                            <span>metadata.swiss</span>
+                            <span class="preview-label">Preview</span>
+                            <strong>Disponible dès l'été 2027</strong>
+                        </button>
+                    </div>
+                </section>
+
+                <section class="page-section" id="fr-projet">
+                    <h2>metadata.swiss – projet pour la future plateforme unifiée de métadonnées de la Suisse</h2>
+                    <p>L’Office fédéral de la statistique (OFS) gère aujourd’hui deux plateformes de métadonnées* : <a href="https://opendata.swiss/fr/">opendata.swiss</a> pour les données publiques ouvertes et <a href="https://www.i14y.admin.ch/fr/home">I14Y</a> pour l'interopérabilité des données. Pour simplifier l’accès à l’information et améliorer l’efficacité de l’administration, ces deux outils fusionneront en 2028 pour devenir <strong>metadata.swiss</strong>.</p>
+                    <p>metadata.swiss deviendra le <strong>catalogue de métadonnées national</strong> et un instrument qui soutient <strong>l’harmonisation des données et l’interopérabilité</strong>. Il répertoriera les jeux de données d’intérêt public, des APIs et des prestations numériques des autorités dans le respect des principes FAIR ; et cartographiera les structures de données, les nomenclatures et les données de référence, en rendant visible leur interaction.</p>
+                    <details>
+                        <summary>Qu’est-ce qu’une métadonnée ?</summary>
+                        <p>Les métadonnées sont des informations structurées décrivant le contenu, la structure, l’origine ou le contexte des données. Elles sont essentielles pour la gestion, la recherche et l’interopérabilité des données.</p>
+                    </details>
+                    <details>
+                        <summary>Le portail opendata.swiss</summary>
+                        <p>Le portail opendata.swiss met à disposition un catalogue de plus de 17 000 jeux de données issus de la Confédération, des cantons, des communes et d’autres organisations. Il facilite la recherche et l’utilisation de données publiques et encourage leur réutilisation dans des domaines variés, comme la santé, la démographie, la mobilité ou la météo.</p>
+                    </details>
+                    <details>
+                        <summary>Plateforme d’interopérabilité I14Y</summary>
+                        <p>La plateforme d’interopérabilité I14Y permet aux autorités suisses de documenter, rechercher et comparer des jeux de données et des interfaces. Elle facilite l’harmonisation des données grâce à la réutilisation de définitions fondamentales, appelées concepts. Cette plateforme soutient ainsi une gestion plus efficace des données dans l’administration publique suisse.</p>
+                    </details>
+                </section>
+
+                <section class="page-section" id="fr-objectifs">
+                    <h2>Ce que la nouvelle plateforme proposera</h2>
+                    <p>La fusion des plateformes <a href="https://opendata.swiss/fr">opendata.swiss</a> et <a href="https://www.i14y.admin.ch/fr/home">I14Y</a> au sein de metadata.swiss apportera une gestion consolidée des métadonnées:</p>
+                    <ul class="feature-grid">
+                        <li><strong>Accès unifiée et processus simplifiés</strong><span>Une porte d’entrée unique pour les métadonnées pertinentes de l’administration, éliminant la nécessité de naviguer entre différentes plateformes.</span></li>
+                        <li><strong>Gouvernance consolidée :</strong><span>Un instrument pour la gestion des métadonnées, favorisant la cohérence et la qualité des données à l’échelle nationale.</span></li>
+                        <li><strong>Un ensemble de connaissances spécialisées</strong><span>La nouvelle plateforme intègrera les réflexions, expertises et compétences acquises lors des projets précédents (opendata.swiss next, I14Y), évitant ainsi des développements redondants.</span></li>
+                        <li><strong>Compatibilité internationale</strong><span>Une architecture conçue pour maximiser l’alignement avec les standards européens et faciliter les échanges transfrontaliers.</span></li>
+                        <li><strong>Cartographie des données</strong><span>Une visualisation claire des liens entre jeux de données, interfaces (API), nomenclatures et données de référence.</span></li>
+                    </ul>
+                    <h3 id="fr-projet-objectifs">Objectifs du projet, bénéfices et cas concrets</h3>
+                    <p>Le projet metadata.swiss vise à soutenir un écosystème de données plus efficace et durable pour l’ensemble de l’administration et du public.</p>
+                    <details>
+                        <summary>Objectifs principaux</summary>
+                        <ul>
+                            <li><strong>Consolidation :</strong> Optimiser l’accès et la gouvernance des métadonnées via une plateforme unique.</li>
+                            <li><strong>Efficacité (« Once-only ») :</strong> Permettre une saisie unique des métadonnées pour une utilisation multiple, allégeant la charge administrative.</li>
+                            <li><strong>Transparence :</strong> Renforcer la lisibilité et l’ouverture de l’administration suisse.</li>
+                            <li><strong>Optimisation :</strong> Harmoniser et rationaliser les ressources techniques et organisationnelles de la Confédération.</li>
+                            <li><strong>Pérennité :</strong> Assurer une infrastructure durable pour la gestion des métadonnées nationales.</li>
+                        </ul>
+                    </details>
+                    <details>
+                        <summary>Bénéfices attendus</summary>
+                        <ul>
+                            <li><strong>Pour les utilisateurs :</strong> Un point d’accès centralisé, une recherche simplifiée et une meilleure vue d’ensemble des interactions entre les données.</li>
+                            <li><strong>Pour les fournisseurs :</strong> Des processus de publication unifiés, moins de redondances et un accompagnement ciblé.</li>
+                            <li><strong>Pour l’OFS comme gestionnaire de la plateforme :</strong> Une réduction des coûts de développement et de maintenance.</li>
+                            <li><strong>Pour l’écosystème des données de l’administration :</strong> Un écosystème propice à l’utilisation multiple des données pour l’administration publiques, l’économie, la recherche et la société civile.</li>
+                        </ul>
+                    </details>
+                    <details>
+                        <summary>Exemples d'utilisation</summary>
+                        <p>La plateforme metadata.swiss répond à des besoins concrets et variés au sein de l’écosystème des données en Suisse. Les exemples suivants illustrent comment la gestion des métadonnées, l’interopérabilité technique et sémantique profitent aux différents acteurs :</p>
+                        <ul>
+                            <li>Un <strong>journaliste de données</strong> recherche une source officielle et vérifiée concernant les <strong>résultats des dernières votations fédérales</strong> pour une analyse de données. La plateforme permet d’identifier et d’accéder facilement les jeux de données certifiés provenant de l’administration publique.</li>
+                            <li>Un <strong>bureau d’ingénieurs</strong> souhaite <strong>optimiser les installations de traitement des eaux</strong>. À l'avenir, il prévoit d'intégrer des prévisions et des données de mesure météorologiques. Grâce à la recherche facilitée des interfaces (API) météorologiques et à leur documentation technique précise, l’entreprise peut intégrer ces flux de données en temps réel dans ses systèmes de contrôle, favorisant ainsi l’innovation et la protection de l’environnement.</li>
+                            <li>L'<strong>Office fédéral de l'agriculture (OFAG)</strong> établit une <strong>nomenclature des surfaces agricoles</strong> (p. ex. terres arables, surfaces herbagères permanentes) qui revêt une importance particulière dans le cadre des paiements directs. Ces catégories de surfaces, accompagnées de leurs codes, ainsi que d'autres listes de codes standardisées de l'OFAG peuvent être réutilisées dans les systèmes d'information cantonaux. La publication de ces nomenclatures sur la plateforme garantit leur visibilité et facilite leur réutilisation dans les cantons.</li>
+                            <li>Un <strong>développeur</strong> au sein de l’administration fédérale doit intégrer la <strong>liste historisée des communes dans une nouvelle application numérique</strong>. La plateforme sert de point d’entrée unique pour localiser la documentation technique des interfaces existantes, vérifier leur conformité et les interroger directement. Cela accélère le développement nouvelles applications et réduit la redondance des développements techniques.</li>
+                        </ul>
+                    </details>
+                </section>
+
+                <section class="page-section" id="fr-roadmap">
+                    <h2>Roadmap et planification</h2>
+                    <p>Le projet metadata.swiss est actuellement en phase d’initialisation. Il s’appuie sur le <a href="https://opendata.swiss/fr/opendata-swiss-next">projet opendata.swiss next</a> (dont la mise en production est prévue courant 2027) et sur les développements d’I14Y.</p>
+                    <ol class="timeline">
+                        <li><strong>2024-2026: Initialisation et Conception</strong><span>Définition de l’architecture commune, élaboration du modèle de gouvernance et planification détaillée de la fusion.</span></li>
+                        <li><strong>2026-2027 : Développement et Alignement</strong><span>Validation par le département et sécurisation du financement. Mise en place du backend commun et alignement progressif des fonctionnalités d’opendata.swiss et d'I14Y.</span></li>
+                        <li><strong>2028 : Fusion et Migration</strong><span>Regroupement effectif des deux plateformes sous metadata.swiss. Migration des données et transition des fournisseurs et utilisateurs vers les nouvelles interfaces.</span></li>
+                        <li><strong>Post-2028 : Optimisation et Expansion</strong><span>Décommissionnement progressif des anciennes instances séparées et déploiement de services avancés.</span></li>
+                    </ol>
+                    <p class="note">Les dates exactes seront communiquées ultérieurement. Nous vous tiendrons informés régulièrement au fur et à mesure des étapes importantes.</p>
+                </section>
+
+                <section class="page-section" id="fr-transition">
+                    <h2>Ce que vous devez savoir en tant qu'utilisateur/fournisseur</h2>
+                    <p>La création de <strong>metadata.swiss</strong> implique une évolution dans la manière d’accéder et de publier des métadonnées.</p>
+                    <p>À terme, l’OFS proposera une seule plateforme pour consulter et publier des métadonnées. Pour les portails I14Y et opendata.swiss, la compatibilité sera garantie autant que possible et les données seront migrées. Le standard DCAT-AP-CH reste la norme de référence pour les métadonnées.</p>
+                    <p>Une nouvelle interface claire et conviviale sera déployée. L’équipe du projet travaillera en étroite collaboration avec les parties prenantes pour définir les besoins et assurer une transition fluide. Des comités de pilotage incluant les cantons et les utilisateurs externes sont mis en place pour recueillir les expertises.</p>
+                </section>
+
+                <section class="page-section" id="fr-faq">
+                    <h2>FAQ</h2>
+                    <details>
+                        <summary>1. Quelle est la différence entre le portail opendata.swiss, la plateforme I14Y et la plateforme metadata.swiss ?</summary>
+                        <p>opendata.swiss est actuellement la plateforme dédiée aux données ouvertes (OGD). I14Y est la plateforme pour l’interopérabilité et qui fournit des métadonnées sur les interfaces, les structures de données et les nomenclatures. metadata.swiss est la future plateforme unifiée qui regroupera, à l’horizon 2028, les fonctionnalités d’opendata.swiss et d’I14Y.</p>
+                    </details>
+                    <details>
+                        <summary>2. Est-ce que les développements prévus pour les portails actuels sont caducs ?</summary>
+                        <p>Non. L’objectif est d’éviter les développements en double. Les enseignements, les connaissances spécialisées et les compétences acquis dans le cadre des projets menés jusqu'à présent (opendata.swiss next et I14Y) seront systématiquement mis à profit dans la mise en œuvre technique de la nouvelle plateforme metadata.swiss.</p>
+                    </details>
+                    <details>
+                        <summary>3. Que deviennent les portails opendata.swiss et I14Y ?</summary>
+                        <ul>
+                            <li><strong>Pour I14Y :</strong> Les données seront migrées pas à pas vers la nouvelle plateforme. La compatibilité reste garantie. Le standard DCAT-AP CH continuera d'être utilisée.</li>
+                            <li><strong>Pour opendata.swiss :</strong> Le contrat actuel avec le prestataire arrive à terme. Le projet opendata.swiss next assure la transition vers une nouvelle architecture qui constituera une partie de la base technique pour la future fusion dans metadata.swiss. Le rôle central de portail d’agrégation pour les données ouvertes sera maintenu et renforcé.</li>
+                        </ul>
+                    </details>
+                    <details>
+                        <summary>4. Quand metadata.swiss sera-t-elle en ligne ?</summary>
+                        <p>La mise en ligne de metadata.swiss est prévue à l’horizon 2028. D’ici là, les projets opendata.swiss next et l’exploitation d’I14Y se poursuivront. Nous vous tiendrons informés régulièrement au fur et à mesure des étapes importantes.</p>
+                    </details>
+                    <details>
+                        <summary>5. Comment les parties prenantes seront-elles représentées ?</summary>
+                        <p>La représentation des parties prenantes est un enjeu clé. Des comités de projet et des groupes de travail sont mis en place pour intégrer l’expertise des cantons, des communes, de la recherche et du secteur privé. Si vous souhaitez apporter votre expertise, veuillez contacter l’équipe du projet (voir section Contact).</p>
+                    </details>
+                    <details>
+                        <summary>6. Quel est le lien entre le projet metadata.swiss et le projet opendata.swiss next ?</summary>
+                        <p>Le projet «opendata.swiss next» constitue la première étape concrète de mise en œuvre de la «Vision 2030 pour les portails de métadonnées de l’OFS». L’objectif de cette vision est de regrouper progressivement les solutions existantes sur une base technique commune afin d’en améliorer l’efficacité à long terme.</p>
+                        <p>Dans le cadre de cette vision, une solution commune est mise en place sous l’égide de metadata.swiss, qui regroupera à l’avenir les fonctionnalités d’opendata.swiss et d’I14Y sur une base technique uniforme. Cela permettra un développement cohérent des plateformes, réduira les doublons et créera une base durable pour répondre aux exigences futures.</p>
+                    </details>
+                </section>
+
+                <section class="page-section contact-section" id="fr-contact">
+                    <h2>Contact</h2>
+                    <p>Pour suivre l’avancement du projet metadata.swiss, nous vous invitons à consulter régulièrement cette page : c’est ici que toutes les actualités, mises à jour de la roadmap et annonces importantes concernant la fusion des portails seront publiées.</p>
+                    <p>Les <a href="https://www.bfs.admin.ch/bfs/fr/home/services/ogd/communaute/newsmail.html">newsletter OGD</a> et <a href="https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/kontakt/newsmail-abonnement.html">I14Y</a> relaieront également ces informations de manière synthétique selon l’actualité du projet.</p>
+                    <p>Pour toute question, proposer votre expertise ou toute demande d’assistance, l’équipe de projet se tient à votre disposition : <a href="mailto:opendata@bfs.admin.ch">opendata@bfs.admin.ch</a> / <a href="mailto:i14y@bfs.admin.ch">i14y@bfs.admin.ch</a></p>
+                    <div id="fr-informations-complementaires">
+                        <h2>Informations complémentaires</h2>
+                        <details>
+                            <summary>Liens concernant la plateforme d'interopérabilité I14Y</summary>
+                            <ul>
+                                <li><a href="https://www.i14y.admin.ch">La plateforme d’interopérabilité</a> – La plateforme d'interopérabilité I14Y est le catalogue national regroupant les données administratives internes et publiques. Elle sert avant tout à l'harmonisation des données.</li>
+                                <li><a href="https://www.bfs.admin.ch/bfs/fr/home/nadb/nadb.html">Programme de gestion nationale des données (NaDB)</a> – La plateforme d'interopérabilité I14Y a été lancée en tant que projet dans le cadre du programme de gestion nationale des données (NaDB).</li>
+                            </ul>
+                        </details>
+                        <details>
+                            <summary>Liens concernant le portail opendata.swiss</summary>
+                            <ul>
+                                <li><a href="https://www.opendata.swiss">Le portail opendata.swiss</a> – opendata.swiss est la plateforme suisse dédiée aux données ouvertes, gérée par le centre de compétences Gestion des données. Elle permet d’accéder à une vaste sélection de jeux de données publiques provenant de nombreuses organisations parmi lesquelles figurent les autorités fédérales, cantonales et communales. L’objectif de cette plateforme est de promouvoir l’ouverture des données et d’encourager leur réutilisation pour favoriser l’innovation et la transparence.</li>
+                                <li><a href="https://www.bfs.admin.ch/fr/centre-de-competences-gestion-des-donnees">Guides pour la publication de données ouvertes (OGD)</a> – Depuis 2024, la LMETA garantit l’accès libre aux données publiques. Pour soutenir les unités administratives à les publier, deux guides sont disponibles : un guide stratégique pour les propriétaires de données (Data Owners) et un guide pratique pour les gestionnaires de données (Data Stewards).</li>
+                                <li><a href="https://opendata.swiss/fr/showcase">Cas pratiques d’utilisation des OGD en Suisse</a> – Découvrez des applications, visualisations et projets réalisés à partir de données publiques ouvertes. Ces exemples illustrent l'impact de l'Open Government Data (OGD) sur l'innovation et la société.</li>
+                            </ul>
+                        </details>
+                        <details>
+                            <summary>Bases légales</summary>
+                            <ul>
+                                <li><a href="https://www.fedlex.admin.ch/eli/fga/2023/787">Loi fédérale sur l’utilisation de moyens électroniques pour l’exécution des tâches des autorités (LMETA)</a> – La base légale se trouve dans la Loi fédérale sur l’utilisation de moyens électroniques pour l’exécution des tâches des autorités (LMETA), notamment aux articles 10 (données ouvertes) et 14 (interopérabilité).</li>
+                                <li><a href="https://www.fedlex.admin.ch/eli/cc/2025/235">Ordonnance sur les services numériques et la transformation numérique dans l’administration fédérale</a> – L'ordonnance sur les services numériques et la transformation numérique dans l'administration fédérale (DigiV) précise la loi LMETA.</li>
+                            </ul>
+                        </details>
+                        <details>
+                            <summary>Restez informé</summary>
+                            <ul>
+                                <li><a href="https://www.bfs.admin.ch/bfs/fr/home/services/ogd/communaute/newsmail.html">Newsletter d'opendata.swiss</a></li>
+                                <li><a href="https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/kontakt/newsmail-abonnement.html">Newsletter d'I14Y</a></li>
+                                <li><a href="https://www.bfs.admin.ch/fr/newsmail-fr">S'abonner aux newsletters</a></li>
+                                <li><a href="https://www.linkedin.com/showcase/opendata-swiss/">Chaîne LinkedIn d'opendata.swiss</a></li>
+                                <li><a href="https://www.linkedin.com/showcase/i14y/">Chaîne LinkedIn d'I14Y</a></li>
+                            </ul>
+                        </details>
+                    </div>
+                </section>
+                    </div>
+                    <aside class="toc" aria-labelledby="fr-toc-title">
+                        <nav aria-label="Table des matières">
+                            <h2 id="fr-toc-title">Table des matières</h2>
+                            <ul>
+                                <li><a href="#fr-acces-direct">Accès direct</a></li>
+                                <li><a href="#fr-projet">metadata.swiss – projet pour la future plateforme unifiée de métadonnées de la Suisse</a></li>
+                                <li><a href="#fr-objectifs">Ce que la nouvelle plateforme proposera</a></li>
+                                <li><a href="#fr-projet-objectifs">Objectifs du projet, bénéfices et cas concrets</a></li>
+                                <li><a href="#fr-roadmap">Roadmap et planification</a></li>
+                                <li><a href="#fr-transition">Ce que vous devez savoir en tant qu'utilisateur/fournisseur</a></li>
+                                <li><a href="#fr-faq">FAQ</a></li>
+                                <li><a href="#fr-contact">Contact</a></li>
+                                <li><a href="#fr-informations-complementaires">Informations complémentaires</a></li>
+                            </ul>
+                        </nav>
+                    </aside>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer>
         <div class="footer-content">
-            <p>© 2026 Federal Statistical Office</p>
+            <p>© 2026 Bundesamt für Statistik / Office fédéral de la statistique</p>
         </div>
     </footer>
 
     <script>
         (function () {
-            var SUPPORTED_LANGS = ["de", "fr"];
-            var switchLinks = document.querySelectorAll(".language-switcher a[data-lang]");
+            var supportedLanguages = ["de", "fr"];
+            var switchLinks = document.querySelectorAll("[data-lang]");
             var sections = document.querySelectorAll("[data-lang-section]");
             var header = document.querySelector("header");
+            var tocLinks = document.querySelectorAll(".toc a");
 
             function syncHeaderHeight() {
-                if (!header) {
-                    return;
-                }
                 document.documentElement.style.setProperty("--header-height", header.offsetHeight + "px");
             }
 
             function getRequestedLanguage() {
-                var url = new URL(window.location.href);
-                var queryLang = url.searchParams.get("lang");
-                if (SUPPORTED_LANGS.indexOf(queryLang) !== -1) {
-                    return queryLang;
+                var queryLanguage = new URL(window.location.href).searchParams.get("lang");
+                if (supportedLanguages.indexOf(queryLanguage) !== -1) {
+                    return queryLanguage;
                 }
-
-                var browserLang = (navigator.language || "de").slice(0, 2).toLowerCase();
-                if (SUPPORTED_LANGS.indexOf(browserLang) !== -1) {
-                    return browserLang;
-                }
-
-                return "de";
+                var browserLanguage = (navigator.language || "de").slice(0, 2).toLowerCase();
+                return supportedLanguages.indexOf(browserLanguage) !== -1 ? browserLanguage : "de";
             }
 
-            function applyLanguage(lang) {
-                document.documentElement.lang = lang;
-
+            function applyLanguage(language) {
+                document.documentElement.lang = language;
                 sections.forEach(function (section) {
-                    var visible = section.getAttribute("data-lang-section") === lang;
-                    section.hidden = !visible;
+                    section.hidden = section.getAttribute("data-lang-section") !== language;
                 });
-
                 switchLinks.forEach(function (link) {
-                    var isActive = link.getAttribute("data-lang") === lang;
-                    link.classList.toggle("active", isActive);
-                    if (isActive) {
+                    var active = link.getAttribute("data-lang") === language;
+                    link.classList.toggle("active", active);
+                    if (active) {
                         link.setAttribute("aria-current", "page");
                     } else {
                         link.removeAttribute("aria-current");
@@ -146,6 +464,31 @@
             syncHeaderHeight();
             applyLanguage(getRequestedLanguage());
             window.addEventListener("resize", syncHeaderHeight);
+
+            if ("IntersectionObserver" in window) {
+                var observer = new IntersectionObserver(function (entries) {
+                    entries.forEach(function (entry) {
+                        if (!entry.isIntersecting) {
+                            return;
+                        }
+                        tocLinks.forEach(function (link) {
+                            var active = link.hash === "#" + entry.target.id;
+                            link.classList.toggle("active", active);
+                            if (active) {
+                                link.setAttribute("aria-current", "location");
+                            } else {
+                                link.removeAttribute("aria-current");
+                            }
+                        });
+                    });
+                }, {
+                    rootMargin: "-20% 0px -65% 0px"
+                });
+
+                document.querySelectorAll(".page-section").forEach(function (section) {
+                    observer.observe(section);
+                });
+            }
         })();
     </script>
 </body>
